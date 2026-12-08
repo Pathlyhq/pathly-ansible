@@ -1,12 +1,13 @@
----
 namespace: pathlyhq
 name: pathly
-version: 0.1.0
+version: 0.1.1
 readme: README.md
 authors:
   - Simon Raynaud / keyral (Pathly)
   - Pathly <support@pathlyhq.com>
-description: Ansible modules to manage Pathly monitoring resources (scenarios, webhooks, maintenance windows, SLA targets).
+description: >-
+  Ansible modules to manage Pathly monitoring resources (scenarios, webhooks,
+  maintenance windows, SLA targets).
 license:
   - Apache-2.0
 tags:
@@ -29,5 +30,5 @@ build_ignore:
   - .pytest_cache
   - .coverage
   - htmlcov
-  - "*.pyc"
+  - '*.pyc'
   - __pycache__
