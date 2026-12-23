@@ -25,7 +25,7 @@ Ansible collection to manage [Pathly](https://pathlyhq.com/en?utm_source=github&
 ## Installation
 
 ```bash
-ansible-galaxy collection install pathlyhq.pathly
+ansible-galaxy collection install git+https://github.com/Pathlyhq/pathly-ansible.git,v0.1.0
 ```
 
 From this repository:
