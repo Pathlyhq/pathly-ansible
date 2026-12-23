@@ -23,7 +23,7 @@ Collection Ansible pour gérer les ressources de monitoring [Pathly](https://pat
 ## Installation
 
 ```bash
-ansible-galaxy collection install pathlyhq.pathly
+ansible-galaxy collection install git+https://github.com/Pathlyhq/pathly-ansible.git,v0.1.0
 ```
 
 ## Authentification
